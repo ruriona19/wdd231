@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Instagram</title>
+  <rect x="9" y="9" width="46" height="46" rx="13" fill="none" stroke="#e8efe3" stroke-width="5"/>
+  <circle cx="32" cy="32" r="11" fill="none" stroke="#e8efe3" stroke-width="5"/>
+  <circle cx="46" cy="18" r="3" fill="#a8b86e"/>
+</svg>

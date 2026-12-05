@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Corani Trout mountain and lake emblem</title>
+  <defs>
+    <clipPath id="trout-body">
+      <path d="M34 84c13-15 35-19 55-11 8 3 14 7 19 11-5 4-11 8-19 11-20 8-42 4-55-11Z"/>
+    </clipPath>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="#1f4d36"/>
+
+  <path d="M13 68 39 36l14 17 22-29 40 44H13Z" fill="#a8b86e"/>
+  <path d="m39 36 8 10-7-3-7 8 6-15Zm36-12 12 14-10-4-7 8 5-18Z" fill="#f7f5ed"/>
+  <path d="M13 69h102v10H13z" fill="#3e7a57"/>
+
+  <path d="M13 77c11-4 19 4 30 0s19 4 30 0 19 4 30 0 12 1 12 1" fill="none" stroke="#dce8d7" stroke-linecap="round" stroke-width="2.5" opacity=".8"/>
+  <path d="M13 107c11-4 19 4 30 0s19 4 30 0 19 4 30 0 12 1 12 1" fill="none" stroke="#a8b86e" stroke-linecap="round" stroke-width="2"/>
+
+  <path d="M36 84 15 70l6 14-6 14 21-14Z" fill="#dce8d7" stroke="#f7f5ed" stroke-linejoin="round" stroke-width="1.5"/>
+  <path d="M34 84c13-15 35-19 55-11 8 3 14 7 19 11-5 4-11 8-19 11-20 8-42 4-55-11Z" fill="#f7f5ed" stroke="#dce8d7" stroke-linejoin="round" stroke-width="1.5"/>
+  <g clip-path="url(#trout-body)" fill="none" stroke="#a8b86e" stroke-linecap="round" stroke-width="1.2">
+    <path d="M48 75q0 3-3 5m11-7q0 3-3 5m11-7q0 3-3 5m11-7q0 3-3 5m11-7q0 3-3 5m11-7q0 3-3 5"/>
+    <path d="M44 81q0 3-3 5m11-7q0 3-3 5m11-7q0 3-3 5m11-7q0 3-3 5m11-7q0 3-3 5m11-7q0 3-3 5"/>
+    <path d="M48 87q0 3-3 5m11-7q0 3-3 5m11-7q0 3-3 5m11-7q0 3-3 5m11-7q0 3-3 5m11-7q0 3-3 5"/>
+  </g>
+  <path d="M87 75c-5 5-6 13-1 19" fill="none" stroke="#3e7a57" stroke-linecap="round" stroke-width="1.5"/>
+  <circle cx="99" cy="80" r="3" fill="#fff"/>
+  <circle cx="100" cy="80" r="1.8" fill="#1f4d36"/>
+  <circle cx="100.6" cy="79.4" r=".55" fill="#fff"/>
+  <path d="M106 83q4 1 7 0m-8 3q4 1 7 0" fill="none" stroke="#1f4d36" stroke-linecap="round" stroke-width="1.2"/>
+</svg>

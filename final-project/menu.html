@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore trout dishes, their ingredients, sides, and prices at Corani Trout near Laguna Corani, Cochabamba, Bolivia.">
+    <meta name="author" content="Roberto Uriona">
+    <title>Menu | Corani Trout, Laguna Corani</title>
+
+    <link rel="icon" href="images/favicon.ico" sizes="any">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <script src="scripts/navigation.js" defer></script>
+    <script type="module" src="scripts/menu.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Corani Trout home">
+            <img src="images/corani-trout-mark.svg" alt="" width="44" height="44">
+            <span class="brand-name">Corani Trout</span>
+            <span class="brand-tagline">Fresh from the lake</span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+            <span class="menu-open" aria-hidden="true">☰</span>
+            <span class="menu-close" aria-hidden="true">×</span>
+            <span class="visually-hidden">Open navigation</span>
+        </button>
+
+        <nav id="primary-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="menu.html" aria-current="page">Menu</a>
+            <a href="location.html">Location</a>
+            <a href="reservation.html">Reservations</a>
+        </nav>
+
+        <a class="header-contact" href="#contact">Contact us</a>
+    </header>
+    <main class="menu-page">
+        <section class="menu-intro">
+            <p class="menu-eyebrow">From Corani lake to your table</p>
+            <h1 id="menu-title">Our trout menu</h1>
+            <p>Explore our trout dishes, ingredients, sides, and prices.</p>
+            <a class="button" href="#dishes">Browse the dishes</a>
+        </section>
+        <section class="menu-list" id="dishes" aria-labelledby="dishes-title">
+            <div class="menu-section-heading">
+                <div>
+                    <p class="menu-eyebrow">Fresh from our kitchen</p>
+                    <h2 id="dishes-title">Choose a favorite</h2>
+                </div>
+            </div>
+
+            <div class="dish-grid" id="dish-grid"></div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-brand">
+            <a class="brand-footer" href="index.html">Corani Trout</a>
+            <p>Laguna Corani · Cochabamba, Bolivia</p>
+            <a class="attributions-link" href="attributions.html">Attributions</a>
+        </div>
+
+        <ul class="social-links" aria-label="Social media links">
+            <li>
+                <a href="https://www.facebook.com/" aria-label="Visit Facebook">
+                    <img src="images/social/facebook.svg" alt="">
+                </a>
+            </li>
+            <li>
+                <a href="https://x.com/" aria-label="Visit X">
+                    <img src="images/social/x.svg" alt="">
+                </a>
+            </li>
+            <li>
+                <a href="https://www.instagram.com/" aria-label="Visit Instagram">
+                    <img src="images/social/instagram.svg" alt="">
+                </a>
+            </li>
+        </ul>
+    </footer>
+
+</body>
+
+</html>

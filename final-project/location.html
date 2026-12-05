@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore trout dishes, their ingredients, sides, and prices at Corani Trout near Laguna Corani, Cochabamba, Bolivia.">
+    <meta name="author" content="Roberto Uriona">
+    <title>Location | Corani Trout, Laguna Corani</title>
+
+    <link rel="icon" href="images/favicon.ico" sizes="any">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <script src="scripts/navigation.js" defer></script>
+    <script type="module" src="scripts/location.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Corani Trout home">
+            <img src="images/corani-trout-mark.svg" alt="" width="44" height="44">
+            <span class="brand-name">Corani Trout</span>
+            <span class="brand-tagline">Fresh from the lake</span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+            <span class="menu-open" aria-hidden="true">☰</span>
+            <span class="menu-close" aria-hidden="true">×</span>
+            <span class="visually-hidden">Open navigation</span>
+        </button>
+
+        <nav id="primary-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="location.html" aria-current="page">Location</a>
+            <a href="reservation.html">Reservations</a>
+        </nav>
+
+        <a class="header-contact" href="#contact">Contact us</a>
+    </header>
+    <main class="location-page">
+        <section class="location-intro">
+            <p class="location-eyebrow">Come visit us</p>
+            <h1 id="location-title">Find us at Laguna Corani</h1>
+            <p>Plan your visit and discover the lake and surrounding Andean scenery.</p>
+        </section>
+
+        <section class="location-details">
+            <h2 id="directions-title">Location &amp; directions</h2>
+            <address>
+                <strong>Corani Trout</strong><br>
+                Corani Lake, RN 4, Cochabamba, Bolivia km 60<br>
+                Cochabamba, Bolivia
+            </address>
+        </section>
+
+        <section class="location-map" id="location-map">
+            <h2 id="map-title">Map</h2>
+            <div class="map-placeholder">
+                <iframe src="https://maps.google.com/maps?q=-17.2541232%2C-65.8941729&amp;z=15&amp;output=embed"
+                    title="Google Maps showing Corani Trout at Laguna Corani" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+        <section class="scenic-gallery">
+            <p class="location-eyebrow">Explore the area</p>
+            <h2 id="gallery-title">Laguna Corani</h2>
+            <p>Lake views and nearby scenery.</p>
+
+            <div class="scenic-gallery-grid" id="lake-views-grid"></div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-brand">
+            <a class="brand-footer" href="index.html">Corani Trout</a>
+            <p>Laguna Corani · Cochabamba, Bolivia</p>
+            <a class="attributions-link" href="attributions.html">Attributions</a>
+        </div>
+
+        <ul class="social-links" aria-label="Social media links">
+            <li>
+                <a href="https://www.facebook.com/" aria-label="Visit Facebook">
+                    <img src="images/social/facebook.svg" alt="">
+                </a>
+            </li>
+            <li>
+                <a href="https://x.com/" aria-label="Visit X">
+                    <img src="images/social/x.svg" alt="">
+                </a>
+            </li>
+            <li>
+                <a href="https://www.instagram.com/" aria-label="Visit Instagram">
+                    <img src="images/social/instagram.svg" alt="">
+                </a>
+            </li>
+        </ul>
+    </footer>
+
+</body>
+
+</html>
