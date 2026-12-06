@@ -262,7 +262,7 @@ h3 {
     display: block;
     grid-area: image;
     width: 100%;
-    height: 20rem;
+    height: auto;
 }
 
 /*-------FEATURED-MENU----------*/
