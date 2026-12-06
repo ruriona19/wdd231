@@ -18,6 +18,7 @@
     <link rel="stylesheet" href="styles/small.css">
     <link rel="stylesheet" href="styles/large.css">
     <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/weather.js" defer></script>
     <script type="module" src="scripts/location.js"></script>
 </head>
 
@@ -51,23 +52,35 @@
             <p>Plan your visit and discover the lake and surrounding Andean scenery.</p>
         </section>
 
-        <section class="location-details">
+        <section class="location-map" id="location-map">
             <h2 id="directions-title">Location &amp; directions</h2>
             <address>
                 <strong>Corani Trout</strong><br>
                 Corani Lake, RN 4, Cochabamba, Bolivia km 60<br>
                 Cochabamba, Bolivia
             </address>
-        </section>
-
-        <section class="location-map" id="location-map">
-            <h2 id="map-title">Map</h2>
             <div class="map-placeholder">
                 <iframe src="https://maps.google.com/maps?q=-17.2541232%2C-65.8941729&amp;z=15&amp;output=embed"
                     title="Google Maps showing Corani Trout at Laguna Corani" loading="lazy"
                     referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
                 </iframe>
             </div>
+        </section>
+
+        <section class="location-weather">
+            <h2 id="weather-title">Corani Weather</h2>
+            <p class="weather-location">Current conditions in Corani Lake, Bolivia</p>
+        
+            <div class="weather-summary">
+                <p class="weather-temperature">
+                    <span id="current-temp">Loading...</span>
+                </p>
+                <figure class="weather-condition">
+                    <figcaption aria-live="polite">Loading conditions...</figcaption>
+                </figure>
+            </div>
+        
+            <p class="weather-source">Weather data provided by OpenWeatherMap</p>
         </section>
 
         <section class="scenic-gallery">
