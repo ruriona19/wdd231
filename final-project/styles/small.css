@@ -484,8 +484,7 @@ h3 {
     color: var(--text);
     line-height: 1.1;
 }
-
-.location-details,
+.location-weather,
 .location-map {
     min-width: 0;
     margin: 0;
@@ -494,13 +493,28 @@ h3 {
     background: #fff;
 }
 
-.location-details h2,
+.location-weather {
+    min-width: 0;
+    margin: 0;
+    padding: 1.5rem 1rem;
+    border: 2px solid var(--pale-green);
+    background: #fff;
+    color: var(--text);
+    text-align: center;
+}
+
+.location-weather h2,
 .location-map h2 {
     margin: 0 0 1rem;
     color: var(--forest);
 }
 
-.location-details address {
+.location-weather h2 {
+    margin-bottom: 0.75rem;
+    font-size: clamp(1.75rem, 7vw, 2.5rem);
+}
+
+.location-map address {
     margin-bottom: 1rem;
     font-style: normal;
 }
@@ -523,6 +537,57 @@ h3 {
     width: 100%;
     height: 18rem;
     border: 0;
+}
+
+.weather-location {
+    margin: 0 0 1.25rem;
+    color: var(--text);
+    font-size: clamp(1rem, 4vw, 1.25rem);
+}
+
+.weather-summary {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(1rem, 7vw, 3rem);
+    margin: 0 0 1.5rem;
+}
+
+.weather-temperature {
+    margin: 0;
+    color: var(--forest);
+    font-size: clamp(2.25rem, 10vw, 3.25rem);
+    font-weight: 800;
+    line-height: 1;
+}
+
+.weather-temperature strong {
+    font-weight: inherit;
+}
+
+.weather-condition {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+}
+
+.weather-condition img {
+    width: 3.75rem;
+    height: 3.75rem;
+}
+
+.weather-condition figcaption {
+    margin: 0;
+    color: var(--forest);
+    font-size: clamp(1rem, 4vw, 1.25rem);
+    font-weight: 800;
+}
+
+.weather-source {
+    margin: 0.5rem 0 0;
+    color: var(--text);
+    font-size: 0.95rem;
 }
 
 /* SCENIC GALLERY */
