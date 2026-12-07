@@ -60,17 +60,37 @@
                 Cochabamba, Bolivia
             </address>
             <div class="map-placeholder">
-                <iframe src="https://maps.google.com/maps?q=-17.2541232%2C-65.8941729&amp;z=15&amp;output=embed"
-                    title="Google Maps showing Corani Trout at Laguna Corani" loading="lazy"
+                <button class="map-preview" id="map-preview" type="button">
+                    <img src="images/map-preview.webp" alt="" width="720" height="405" loading="lazy">
+                    <span>View interactive map</span>
+                </button>
+            </div>
+
+            <dialog class="map-dialog" id="map-dialog">
+                <div class="map-dialog-header">
+                    <h2 id="map-dialog-title">Corani Trout on the map</h2>
+                    <button id="close-map" type="button">×</button>
+                </div>
+
+                <iframe id="map-frame"
+                    data-src="https://maps.google.com/maps?q=-17.2541232%2C-65.8941729&amp;z=15&amp;output=embed"
+                    title="Google Maps showing Corani Trout in Laguna Corani" loading="lazy"
                     referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
                 </iframe>
-            </div>
+
+                <p>
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=-17.2541232%2C-65.8941729"
+                        target="_blank" rel="noopener noreferrer">
+                        Open in Google Maps
+                    </a>
+                </p>
+            </dialog>
         </section>
 
         <section class="location-weather">
             <h2 id="weather-title">Corani Weather</h2>
             <p class="weather-location">Current conditions in Corani Lake, Bolivia</p>
-        
+
             <div class="weather-summary">
                 <p class="weather-temperature">
                     <span id="current-temp">Loading...</span>
@@ -79,8 +99,8 @@
                     <figcaption aria-live="polite">Loading conditions...</figcaption>
                 </figure>
             </div>
-        
-            <p class="weather-source">Weather data provided by OpenWeatherMap</p>
+
+            <p class="weather-source">Weather data provided by Google Maps</p>
         </section>
 
         <section class="scenic-gallery">
