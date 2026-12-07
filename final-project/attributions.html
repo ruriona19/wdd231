@@ -30,7 +30,29 @@
 </head>
 
 <body>
-    <main>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Corani Trout home">
+            <img src="images/corani-trout-mark.svg" alt="" width="44" height="44">
+            <span class="brand-name">Corani Trout</span>
+            <span class="brand-tagline">Fresh from the lake</span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+            <span class="menu-open" aria-hidden="true">☰</span>
+            <span class="menu-close" aria-hidden="true">×</span>
+            <span class="visually-hidden">Open navigation</span>
+        </button>
+
+        <nav id="primary-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="location.html">Location</a>
+            <a href="reservation.html" aria-current="page">Reservations</a>
+        </nav>
+
+        <a class="header-contact" href="#contact">Contact us</a>
+    </header>
+    <main class="attributions-page">
         <h1>Attributions</h1>
         <h2>Menu Dishes</h2>
         <ul>
@@ -122,5 +144,30 @@
         </ul>
     </main>
 </body>
+<footer class="site-footer">
+    <div class="footer-brand">
+        <a class="brand-footer" href="index.html">Corani Trout</a>
+        <p>Laguna Corani · Cochabamba, Bolivia</p>
+        <a class="attributions-link" href="attributions.html">Attributions</a>
+    </div>
+
+    <ul class="social-links" aria-label="Social media links">
+        <li>
+            <a href="https://www.facebook.com/" aria-label="Visit Facebook">
+                <img src="images/social/facebook.svg" alt="">
+            </a>
+        </li>
+        <li>
+            <a href="https://x.com/" aria-label="Visit X">
+                <img src="images/social/twitter-x.svg" alt="">
+            </a>
+        </li>
+        <li>
+            <a href="https://www.instagram.com/" aria-label="Visit Instagram">
+                <img src="images/social/instagram.svg" alt="">
+            </a>
+        </li>
+    </ul>
+</footer>
 
 </html>
