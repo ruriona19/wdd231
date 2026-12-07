@@ -5,10 +5,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Explore trout dishes, their ingredients, sides, and prices at Corani Trout near Laguna Corani, Cochabamba, Bolivia.">
+        content="Request a table at Corani Trout near Laguna Corani, Bolivia. Share your preferred date, time, and party size; we will follow up about availability.">
     <meta name="author" content="Roberto Uriona">
-    <title>Reservation | Corani Trout, Laguna Corani</title>
-
+    <title>Reservations | Corani Trout, Laguna Corani</title>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Corani Trout">
+    <meta property="og:title" content="Reserve a Table at Corani Trout">
+    <meta property="og:description"
+        content="Send us your preferred date, arrival time, and number of guests to request a reservation.">
+    <meta property="og:image"
+        content="https://ruriona19.github.io/wdd231/final-project/images/laguna-corani-hero-desktop.webp">
+    <meta property="og:image:alt" content="Scenic view of Laguna Corani near Corani Trout">
+    <meta property="og:url"
+        content="https://ruriona19.github.io/wdd231/final-project/reservation.html">
     <link rel="icon" href="images/favicon.ico" sizes="any">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -64,9 +73,9 @@
                 </fieldset>
                 <fieldset>
                     <legend>Visit details</legend>
-                    <label>Preferred date * </span> <input name="date" type="date" required></label>
+                    <label>Preferred date * <input name="date" type="date" required></label>
                     <label>Preferred arrival time * <input name="time" type="time" required></label>
-                    <label>Number of guests *</span> <input name="guests" type="number" min="1" required></label>
+                    <label>Number of guests * <input name="guests" type="number" min="1" required></label>
                 </fieldset>
                 <label>Special requests<textarea name="requests" rows="4" maxlength="300"></textarea></label>
                 <button type="submit">Send reservation request</button>
