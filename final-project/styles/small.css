@@ -1041,3 +1041,10 @@ h3 {
     outline: 2px solid var(--pale-green);
     outline-offset: 3px;
 }
+
+.footer-video-link {
+    display: block;
+    margin-top: 0.5rem;
+    color: var(--pale-green);
+    font-weight: 700;
+}
