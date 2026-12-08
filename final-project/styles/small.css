@@ -714,6 +714,11 @@ h3 {
     font-size: 0.9rem;
 }
 
+.lake-view-card figcaption .lake-view-highlight {
+    color: var(--forest);
+    font-weight: 700;
+}
+
 /*-----------RESERVATION PAGE-------------*/
 .reservation-page {
     display: grid;

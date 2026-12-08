@@ -21,7 +21,11 @@ const cards = lakeViews.map((view) => {
     const description = document.createElement("span");
     description.textContent = view.caption;
 
-    caption.append(title, description);
+    const highlight = document.createElement("span");
+    highlight.className = "lake-view-highlight";
+    highlight.textContent = `Highlight: ${view.highlight}`;
+
+    caption.append(title, description, highlight);
     figure.append(image, caption);
 
     return figure;
