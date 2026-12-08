@@ -190,8 +190,36 @@ h3 {
 }
 
 .hero-description {
-    margin: 0 0 1.75rem;
+    margin: 0 0 0.75rem;
     font-size: clamp(1.1rem, 4vw, 1.4rem);
+}
+
+.visit-message {
+    display: flex;
+    align-items: left;
+    justify-content: space-between;
+    gap: 0.5rem;
+    max-width: 32rem;
+    margin: 0;
+    padding: 0 0 1rem;
+    color: #fff;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.visit-message strong {
+    flex: 0 0 auto;
+    min-width: 0;
+    white-space: nowrap;
+}
+
+.visit-message span {
+    flex: 0 1 55%;
+    min-width: 0;
+    margin-left: auto;
+    font-weight: 700;
+    text-align: right;
+    overflow-wrap: anywhere;
 }
 
 .hero-actions {
