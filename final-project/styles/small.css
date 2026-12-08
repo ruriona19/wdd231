@@ -896,6 +896,32 @@ h3 {
     background: var(--green);
 }
 
+/* ATTRIBUTIONS PAGE */
+
+.attributions-page {
+    width: min(100% - 2rem, 70rem);
+    margin: 2rem auto;
+    padding: clamp(1.25rem, 4vw, 3rem);
+    border: 2px solid var(--pale-green);
+    background: #fff;
+}
+
+.attributions-page a {
+    color: var(--forest);
+    font-weight: 700;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.15em;
+}
+
+.attributions-page a:hover {
+    color: var(--green);
+}
+
+.attributions-link[aria-current="page"] {
+    font-weight: 800;
+    text-decoration-thickness: 0.15em;
+}
+
 /*-----------FOOTER-------------*/
 .site-header,
 .site-footer {
