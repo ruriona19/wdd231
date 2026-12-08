@@ -214,10 +214,10 @@ h3 {
 }
 
 .visit-message span {
-    flex: 0 1 55%;
+    flex: 0 1 auto;
     min-width: 0;
     margin-left: auto;
-    font-weight: 700;
+    font-weight: 900;
     text-align: right;
     overflow-wrap: anywhere;
 }
